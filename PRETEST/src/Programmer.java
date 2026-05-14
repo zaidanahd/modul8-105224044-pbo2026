@@ -9,4 +9,3 @@ public class Programmer extends Karyawan {
         return gajiPokok;
     }
 }
-
